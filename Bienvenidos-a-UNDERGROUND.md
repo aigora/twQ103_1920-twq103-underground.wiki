@@ -20,8 +20,9 @@ Representa un esquema del proceso realizado:
 ![](https://github.com/aigora/twQ103_1920-twq103-underground/blob/master/horario.png)
 * >Finalmente, una vez guardada la reserva el usuario podrá volver al inicio o salir del programa, deseándole un buen viaje.
 ![](https://github.com/aigora/twQ103_1920-twq103-underground/blob/master/fin.png)
-
+## Explicación fichero
 Una vez, el programa  ha finalizado, en el fichero denominado datos.txt se guardan los datos del  usuario, como su contraseña y su usuario de forma permanente, de esta forma cuando se abra el fichero veremos los datos de nuestros usuarios.
+
 
 
 
