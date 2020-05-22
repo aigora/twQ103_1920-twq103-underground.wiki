@@ -19,7 +19,7 @@ Representa un esquema del proceso realizado:
 * > En este caso se dispone de una franja horaria donde el usuario podrá elegir a que hora quiere comenzar su viaje
 
 * >Finalmente, una vez guardada la reserva el usuario podrá volver al inicio o salir del programa, deseándole un buen viaje.
-![](https://github.com/aigora/twQ103_1920-twq103-underground/blob/master/foto24.png)
+
 
 
 
