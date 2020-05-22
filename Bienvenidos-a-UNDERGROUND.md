@@ -6,6 +6,10 @@ La idea de nuestro trabajo es llevar a cabo una agencia de viajes algo más mode
 1. Diagrama de flujo
 Representa un esquema del proceso realizado:
 
+2. Programa
+* El usuario debe iniciar sesión o registrarse. Los datos del usuario se guardarán en un fichero llamado datos.txt. En el caso de que la contraseña no sea correcta, la volverá a pedir.
+
+
 
 
 
