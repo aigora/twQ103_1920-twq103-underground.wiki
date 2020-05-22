@@ -7,7 +7,11 @@ La idea de nuestro trabajo es llevar a cabo una agencia de viajes algo más mode
 Representa un esquema del proceso realizado:
 
 2. Programa
-* El usuario debe iniciar sesión o registrarse. Los datos del usuario se guardarán en un fichero llamado datos.txt. En el caso de que la contraseña no sea correcta, la volverá a pedir.
+* > El usuario debe iniciar sesión o registrarse. Los datos del usuario se guardarán en un fichero llamado datos.txt. En el caso de que la contraseña no sea correcta, la volverá a pedir.
+![](https://github.com/aigora/twQ103_1920-twq103-underground/blob/master/2020-05-22.png)
+
+* A continuación el programa leerá el fichero donde están todos los países a los que se puede viajar y se mostrarán por pantalla, el usuario deberá seleccionar el que desee. En el caso de que se seleccione un país que no esté en la lista, el programa te lo volverá a pedir  hasta que sea correcto.
+
 
 
 
