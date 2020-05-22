@@ -5,13 +5,17 @@ La idea de nuestro trabajo es llevar a cabo una agencia de viajes algo más mode
 ## Funcionamiento
 1. Diagrama de flujo
 Representa un esquema del proceso realizado:
+![](https://github.com/aigora/twQ103_1920-twq103-underground/blob/master/Diagrama%20de%20flujo.png)
 
 2. Programa
 * > El usuario debe iniciar sesión o registrarse. Los datos del usuario se guardarán en un fichero llamado datos.txt. En el caso de que la contraseña no sea correcta, la volverá a pedir.
 ![](https://github.com/aigora/twQ103_1920-twq103-underground/blob/master/2020-05-22.png)
 
-* A continuación el programa leerá el fichero donde están todos los países a los que se puede viajar y se mostrarán por pantalla, el usuario deberá seleccionar el que desee. En el caso de que se seleccione un país que no esté en la lista, el programa te lo volverá a pedir  hasta que sea correcto.
-
+* > A continuación el programa leerá el fichero donde están todos los países a los que se puede viajar y se mostrarán por pantalla, el usuario deberá seleccionar el que desee. En el caso de que se seleccione un país que no esté en la lista, el programa te lo volverá a pedir  hasta que sea correcto.
+//PAISES
+* > Luego, después de elegir el lugar al que desea viajar, el usuario deberá seleccionar el medio de transporte que mejor se adapte a su viaje. Si por algún casual el usuario escoge un transporte que no está en la lista, le dará error y volverá a pedir que seleccione un transporte de la lista.
+//TRANSPORTE
+* > En este caso se dispone de una franja horaria donde el usuario podrá elegir a que hora quiere comenzar su viaje
 
 
 
