@@ -17,7 +17,7 @@ Representa un esquema del proceso realizado:
 * > Luego, después de elegir el lugar al que desea viajar, el usuario deberá seleccionar el medio de transporte que mejor se adapte a su viaje. Si por algún casual el usuario escoge un transporte que no está en la lista, le dará error y volverá a pedir que seleccione un transporte de la lista.
 ![](https://github.com/aigora/twQ103_1920-twq103-underground/blob/master/transporte.png)
 * > En este caso se dispone de una franja horaria donde el usuario podrá elegir a que hora quiere comenzar su viaje
-
+![](https://github.com/aigora/twQ103_1920-twq103-underground/blob/master/horario.png)
 * >Finalmente, una vez guardada la reserva el usuario podrá volver al inicio o salir del programa, deseándole un buen viaje.
 
 
