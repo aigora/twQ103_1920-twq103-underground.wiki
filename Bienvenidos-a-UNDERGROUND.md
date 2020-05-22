@@ -5,5 +5,5 @@ La idea de nuestro trabajo es llevar a cabo una agencia de viajes algo más mode
 ## Funcionamiento
 1. Diagrama de flujo
 
-![diagrama de flujo](https://github.com/aigora/twQ103_1920-twq103-underground/blob/master)
+![diagrama de flujo](https://github.com/aigora/twQ103_1920-twq103-underground)
 
