@@ -5,9 +5,9 @@ En ocasiones preparar y planificar bien nuestro próximo viaje o escapada( sea d
 La idea de nuestro trabajo es llevar a cabo una agencia de viajes algo más modernizada y que te garantiza una mayor comodidad para sus servicios. En primer lugar cuenta con una suscripción totalmente gratuita para que sea más fácil interactuar con nuestros usuarios. En segundo lugar, permite una búsqueda inmediata de los lugares que el usuario seleccione; además su selección incluye cualquier lugar ya sea continental o intercontinental, de manera que el usuario podrá viajar a cualquier parte del mundo si es lo que gusta. En tercer lugar el usuario podrá elegir directamente el medio de transporte que desee utilizar para emprender su viaje, contando desde el coche hasta el avión. Y por último el programa mandará al usuario una confirmación de su reserva.
 ## Funcionamiento
 1. Diagrama de flujo
+
 Representa un esquema del proceso realizado:
 ![](https://github.com/aigora/twQ103_1920-twq103-underground/blob/master/Diagrama%20de%20flujo.png)
-
 2. Programa
 * > El usuario debe iniciar sesión o registrarse. Los datos del usuario se guardarán en un fichero llamado datos.txt. En el caso de que la contraseña no sea correcta, la volverá a pedir.
 ![](https://github.com/aigora/twQ103_1920-twq103-underground/blob/master/primero.png)
