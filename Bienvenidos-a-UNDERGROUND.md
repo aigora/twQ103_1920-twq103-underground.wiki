@@ -1,5 +1,5 @@
 En ocasiones preparar y planificar bien nuestro próximo viaje o escapada( sea de tres días o de meses) nos facilitará la vida después, evitará que ocurran sorpresas inesperadas y que perdamos tiempo en cuestiones logísticas que hubiéramos podido solucionar con anterioridad. Este programa te ayudará a hacerlo de forma rápida y precisa sin ningún tipo de dificultad.
-## OBJETIVO
+## Objetivo
 La idea de nuestro trabajo es llevar a cabo una agencia de viajes algo más modernizada y que te garantiza una mayor comodidad para sus servicios. En primer lugar cuenta con una subscripción totalmente gratuita para que sea más fácil interactuar con nuestros usuarios. En segundo lugar, permite una búsqueda inmediata de los lugares que el usuario seleccione; además su selección incluye cualquier lugar ya sea continental o intercontinental, de manera que el usuario podrá viajar a cualquier parte del mundo si es lo que gusta. En tercer lugar el usuario podrá elegir directamente el medio de transporte que desee utilizar para emprender su viaje, contando desde el coche hasta el avión. Y por último el programa mandará al usuario una confirmación de su reserva.
 ## Funcionamiento
 1. Diagrama de flujo
