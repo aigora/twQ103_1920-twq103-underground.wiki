@@ -18,7 +18,7 @@ Representa un esquema del proceso realizado:
 //TRANSPORTE
 * > En este caso se dispone de una franja horaria donde el usuario podrá elegir a que hora quiere comenzar su viaje
 
-![]https://github.com/aigora/twQ103_1920-twq103-underground/blob/master/foto24.png)
+![](https://github.com/aigora/twQ103_1920-twq103-underground/blob/master/foto24.png)
 
 
 
