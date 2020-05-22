@@ -13,7 +13,7 @@ Representa un esquema del proceso realizado:
 ![](https://github.com/aigora/twQ103_1920-twq103-underground/blob/master/primero.png)
 
 * > A continuación el programa leerá el fichero donde están todos los países a los que se puede viajar y se mostrarán por pantalla, el usuario deberá seleccionar el que desee. En el caso de que se seleccione un país que no esté en la lista, el programa te lo volverá a pedir  hasta que sea correcto.
-//PAISES
+![](https://github.com/aigora/twQ103_1920-twq103-underground/blob/master/Paises.png)
 * > Luego, después de elegir el lugar al que desea viajar, el usuario deberá seleccionar el medio de transporte que mejor se adapte a su viaje. Si por algún casual el usuario escoge un transporte que no está en la lista, le dará error y volverá a pedir que seleccione un transporte de la lista.
 ![](https://github.com/aigora/twQ103_1920-twq103-underground/blob/master/transporte.png)
 * > En este caso se dispone de una franja horaria donde el usuario podrá elegir a que hora quiere comenzar su viaje
